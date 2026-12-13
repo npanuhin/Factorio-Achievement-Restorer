@@ -526,16 +526,41 @@ h1 {
   text-align: center;
   cursor: pointer;
   background: rgba(255, 255, 255, 0.012);
-  border: 1.7px dashed #384053;
-  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  transition: background-color var(--transition-fast);
+}
+
+.dropzone-border {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.dropzone-border rect {
+  x: 0.85px;
+  y: 0.85px;
+  width: calc(100% - 1.7px);
+  height: calc(100% - 1.7px);
+  rx: 13.2px;
+  ry: 13.2px;
+  fill: none;
+  stroke: #384053;
+  stroke-width: 1.7;
+  stroke-dasharray: 4 3;
+  transition: stroke var(--transition-fast);
 }
 
 .dropzone:hover, .dropzone.dragover {
   background: var(--factorio-orange-dim);
-  border-color: var(--factorio-orange);
 }
 
-.dropzone svg {
+.dropzone:hover .dropzone-border rect,
+.dropzone.dragover .dropzone-border rect {
+  stroke: var(--factorio-orange);
+}
+
+.dropzone .dropzone-icon {
   width: 52.8px;
   height: 52.8px;
   color: var(--text-muted);
@@ -549,7 +574,7 @@ h1 {
   transform-origin: center;
 }
 
-.dropzone:hover svg, .dropzone.dragover svg {
+.dropzone:hover .dropzone-icon, .dropzone.dragover .dropzone-icon {
   color: var(--factorio-orange);
 }
 

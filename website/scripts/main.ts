@@ -159,6 +159,21 @@ fileInput.addEventListener('change', (e) => {
   }
 });
 
+// Keep SVG dash pattern snapped to a multiple of 7 (4px dash + 3px gap) at any viewport size
+const dropZoneBorderRect = dropZone.querySelector('.dropzone-border rect') as SVGRectElement | null;
+if (dropZoneBorderRect && typeof ResizeObserver !== 'undefined') {
+  const DASH_PERIOD = 7;
+  const syncDropzoneDash = (): void => {
+    const totalLength = dropZoneBorderRect.getTotalLength();
+    if (totalLength > 0) {
+      const snappedLength = Math.max(DASH_PERIOD, Math.round(totalLength / DASH_PERIOD) * DASH_PERIOD);
+      dropZoneBorderRect.setAttribute('pathLength', String(snappedLength));
+    }
+  };
+  new ResizeObserver(syncDropzoneDash).observe(dropZone);
+  syncDropzoneDash();
+}
+
 function log(msg: string): void {
   const target = statusLogInner || statusLog;
   target.textContent += msg + '\n';

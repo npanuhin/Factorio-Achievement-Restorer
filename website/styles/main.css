@@ -45,25 +45,9 @@
 @font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
-  font-weight: 500;
-  font-display: block;
-  src: url('../assets/fonts/JetBrainsMonoNL-Medium.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'JetBrains Mono';
-  font-style: normal;
   font-weight: 600;
   font-display: block;
   src: url('../assets/fonts/JetBrainsMonoNL-SemiBold.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 700;
-  font-display: block;
-  src: url('../assets/fonts/JetBrainsMonoNL-Bold.woff2') format('woff2');
 }
 
 :root {

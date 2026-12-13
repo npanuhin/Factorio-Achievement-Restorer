@@ -72,13 +72,13 @@
   --card-border: #2a2e39;
   --factorio-orange: #ff9f1c;
   --factorio-orange-hover: #ffa834;
-  --factorio-orange-dim: rgba(255, 159, 28, 0.12);
+  --factorio-orange-deep: #ff8400;
+  --factorio-orange-muted: #c98020;
+  --factorio-orange-dim: color-mix(in srgb, var(--factorio-orange) 12%, transparent);
   --accent-green: #2ec4b6;
-  --accent-red: #e71d36;
   --text: #e2e8f0;
   --text-muted: #8e9bb0;
   --input-bg: #12141a;
-  --radius: 12px;
 
   --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
   --transition-fast: 0.12s var(--ease-snappy);
@@ -100,10 +100,10 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 24px 16px;
+  padding: 48px 16px;
   background-image: 
-    radial-gradient(ellipse at 50% 15%, rgba(255, 159, 28, 0.08), transparent 60%),
-    radial-gradient(ellipse at 85% 85%, rgba(46, 196, 182, 0.04), transparent 50%);
+    radial-gradient(ellipse at 50% 15%, color-mix(in srgb, var(--factorio-orange) 8%, transparent), transparent 60%),
+    radial-gradient(ellipse at 85% 85%, color-mix(in srgb, var(--accent-green) 4%, transparent), transparent 50%);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -129,6 +129,26 @@ body {
   display: flex;
   align-items: center;
   gap: 11px;
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  color: var(--factorio-orange);
+  text-decoration: none;
+  transition: color var(--transition-normal);
+}
+
+.github-link:hover {
+  color: #fff;
+}
+
+.github-icon {
+  display: block;
+  width: 38px;
+  height: 38px;
 }
 
 .gear-icon {
@@ -225,18 +245,18 @@ body {
 
 .custom-select-option:hover,
 .custom-select-option.focused {
-  background: rgba(255, 159, 28, 0.1);
+  background: color-mix(in srgb, var(--factorio-orange) 10%, transparent);
   color: #fff;
 }
 
 .custom-select-option.selected {
-  background: rgba(255, 159, 28, 0.15);
+  background: color-mix(in srgb, var(--factorio-orange) 15%, transparent);
   color: var(--factorio-orange);
   font-weight: 600;
 }
 
 .custom-select-option.selected.focused {
-  background: rgba(255, 159, 28, 0.22);
+  background: color-mix(in srgb, var(--factorio-orange) 22%, transparent);
 }
 
 .custom-select-option.hidden {
@@ -278,8 +298,8 @@ h1 {
   gap: 6.6px;
   padding: 6.6px 15.4px;
   border-radius: 8.8px;
-  background: rgba(255, 159, 28, 0.05);
-  border: 1.1px solid rgba(255, 159, 28, 0.15);
+  background: color-mix(in srgb, var(--factorio-orange) 5%, transparent);
+  border: 1.1px solid color-mix(in srgb, var(--factorio-orange) 15%, transparent);
   cursor: pointer;
   transition: background-color var(--transition-fast), border-color var(--transition-fast);
   user-select: text;
@@ -290,8 +310,8 @@ h1 {
 .mods-warning-wrapper:hover,
 .mods-warning-wrapper.active,
 .mods-warning-wrapper:focus-visible {
-  background: rgba(255, 159, 28, 0.1);
-  border-color: rgba(255, 159, 28, 0.35);
+  background: color-mix(in srgb, var(--factorio-orange) 10%, transparent);
+  border-color: color-mix(in srgb, var(--factorio-orange) 35%, transparent);
 }
 
 .mods-warning-text {
@@ -305,7 +325,7 @@ h1 {
   align-items: center;
   justify-content: center;
   padding: 2.2px;
-  color: #c98020;
+  color: var(--factorio-orange-muted);
   flex-shrink: 0;
   transition: color var(--transition-fast);
 }
@@ -521,6 +541,7 @@ h1 {
 .dropzone {
   margin-top: 24.2px;
   position: relative;
+  container-type: inline-size;
   border-radius: 13.2px;
   padding: 37.4px 22px;
   text-align: center;
@@ -547,7 +568,7 @@ h1 {
   fill: none;
   stroke: #384053;
   stroke-width: 1.7;
-  stroke-dasharray: 4 3;
+  stroke-dasharray: clamp(4px, 0.85cqw, 5.5px) clamp(3px, 0.65cqw, 4px);
   transition: stroke var(--transition-fast);
 }
 
@@ -644,7 +665,7 @@ h1 {
 .progress-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #ff8400, #ff9f1c);
+  background: linear-gradient(90deg, var(--factorio-orange-deep), var(--factorio-orange));
   border-radius: 3.3px;
   transition: width 0.12s linear;
   will-change: width;
@@ -735,7 +756,7 @@ h1 {
   justify-content: center;
   gap: 8.8px;
   background: var(--factorio-orange);
-  color: #101216;
+  color: var(--bg);
   border: 1.1px solid rgba(255, 255, 255, 0.2);
   border-radius: 8.8px;
   padding: 11px 22px;

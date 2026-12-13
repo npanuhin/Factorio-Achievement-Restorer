@@ -159,14 +159,20 @@ fileInput.addEventListener('change', (e) => {
   }
 });
 
-// Keep SVG dash pattern snapped to a multiple of 7 (4px dash + 3px gap) at any viewport size
+// Keep SVG dash pattern snapped to a multiple of current (dash + gap) at any viewport size
 const dropZoneBorderRect = dropZone.querySelector('.dropzone-border rect') as SVGRectElement | null;
 if (dropZoneBorderRect && typeof ResizeObserver !== 'undefined') {
-  const DASH_PERIOD = 7;
   const syncDropzoneDash = (): void => {
     const totalLength = dropZoneBorderRect.getTotalLength();
-    if (totalLength > 0) {
-      const snappedLength = Math.max(DASH_PERIOD, Math.round(totalLength / DASH_PERIOD) * DASH_PERIOD);
+    if (totalLength <= 0) return;
+
+    const dashParts = getComputedStyle(dropZoneBorderRect).strokeDasharray.match(/[\d.]+/g);
+    const dashPeriod = dashParts && dashParts.length >= 2
+      ? Number(dashParts[0]) + Number(dashParts[1])
+      : 9.5;
+
+    if (dashPeriod > 0) {
+      const snappedLength = Math.max(dashPeriod, Math.round(totalLength / dashPeriod) * dashPeriod);
       dropZoneBorderRect.setAttribute('pathLength', String(snappedLength));
     }
   };

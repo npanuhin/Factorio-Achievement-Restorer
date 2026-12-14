@@ -11,6 +11,7 @@
 
   <!-- Open Graph / Facebook / Discord -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Factorio Achievement Restorer">
   <meta property="og:url" content="https://npanuhin.github.io/Factorio-Achievement-Restorer/">
   <meta property="og:title" content="Factorio Achievement Restorer — Re-enable Steam Achievements">
   <meta property="og:description" content="Free online tool to re-enable Steam achievements in Factorio save files after using console commands or cheats.">
@@ -27,21 +28,30 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta name="theme-color" content="#101216">
 
-  <!-- Structured Data: WebApplication (Schema.org JSON-LD) -->
+  <!-- Structured Data: WebSite & WebApplication (Schema.org JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Factorio Achievement Restorer",
-    "url": "https://npanuhin.github.io/Factorio-Achievement-Restorer/",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Windows, macOS, Linux",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "description": "Free online browser tool to re-enable Steam achievements in Factorio saves after using console commands."
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Factorio Achievement Restorer",
+        "url": "https://npanuhin.github.io/Factorio-Achievement-Restorer/"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Factorio Achievement Restorer",
+        "url": "https://npanuhin.github.io/Factorio-Achievement-Restorer/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Windows, macOS, Linux",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free online browser tool to re-enable Steam achievements in Factorio saves after using console commands."
+      }
+    ]
   }
   </script>
 

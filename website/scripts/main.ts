@@ -87,6 +87,22 @@ for (const item of pathHintItems) {
 let patchedZipBlob: Blob | null = null;
 let patchedFileName = '';
 let isLogOpen = false;
+let currentStatusKey: string | null = null;
+let currentStatusParams: Record<string, string | number> = {};
+let currentStepKey: string | null = null;
+let currentStepParams: Record<string, string | number> = {};
+
+function setStatusTitle(key: string, params: Record<string, string | number> = {}): void {
+  currentStatusKey = key;
+  currentStatusParams = params;
+  statusTitle.innerText = t(key, params);
+}
+
+function setStatusStep(key: string, params: Record<string, string | number> = {}): void {
+  currentStepKey = key;
+  currentStepParams = params;
+  statusStepText.textContent = t(key, params);
+}
 
 // Touch & Click handler for tooltip (accessible on mobile & touchscreens)
 if (modsWarningWrapper) {
@@ -125,6 +141,12 @@ const langSelect = new CustomSelect({
     langSelect.updateLabels();
     setSavePathForOS(currentOS);
     updateToggleLogLabel();
+    if (currentStatusKey) {
+      statusTitle.innerText = t(currentStatusKey, currentStatusParams);
+    }
+    if (currentStepKey) {
+      statusStepText.textContent = t(currentStepKey, currentStepParams);
+    }
   }
 });
 
@@ -275,8 +297,8 @@ async function processFile(file: File): Promise<void> {
 
   statusCard.style.display = 'block';
   downloadBtn.style.display = 'none';
-  setStarCtaVisible(false);
-  statusTitle.innerText = t('statusProcessing', { name: file.name });
+  setStatusTitle('statusProcessing', { name: file.name });
+  currentStepKey = null;
   clearLog();
 
   currentVisualWidthPct = 0;
@@ -298,13 +320,16 @@ async function processFile(file: File): Promise<void> {
         break;
       }
       case 'progress': {
-        const stepText = data.stepKey ? t(data.stepKey, data.stepParams) : undefined;
-        updateTargetPct(data.pct, stepText);
+        if (data.stepKey) {
+          setStatusStep(data.stepKey, data.stepParams || {});
+        }
+        updateTargetPct(data.pct);
         break;
       }
       case 'done': {
-        updateTargetPct(100, t('stageComplete'));
-        statusTitle.innerText = t('statusReady');
+        setStatusStep('stageComplete');
+        updateTargetPct(100);
+        setStatusTitle('statusReady');
 
         patchedZipBlob = data.blob;
         const baseName = file.name.replace(/\.zip$/i, '');
@@ -315,13 +340,15 @@ async function processFile(file: File): Promise<void> {
         break;
       }
       case 'clean': {
-        updateTargetPct(100, t('stageComplete'));
-        statusTitle.innerText = t('statusNoCheats');
+        setStatusStep('stageComplete');
+        updateTargetPct(100);
+        setStatusTitle('statusNoCheats');
         break;
       }
       case 'error': {
         log(t('logErr', { msg: data.message }));
-        statusTitle.innerText = t('statusError');
+        setStatusTitle('statusError');
+        currentStepKey = null;
         updateTargetPct(100, data.message);
         break;
       }
@@ -332,7 +359,8 @@ async function processFile(file: File): Promise<void> {
     console.error(err);
     const msg = err.message || 'Worker thread error';
     log(t('logErr', { msg }));
-    statusTitle.innerText = t('statusError');
+    setStatusTitle('statusError');
+    currentStepKey = null;
     updateTargetPct(100, msg);
   };
 

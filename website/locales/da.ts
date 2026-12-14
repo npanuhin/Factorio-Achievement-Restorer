@@ -28,6 +28,7 @@ export const da = {
   logErr: '[-] Der opstod en fejl under behandlingen: {msg}',
   showLog: 'Vis log',
   hideLog: 'Skjul log',
+  starPrompt: 'Hvis dette hjalp, så overvej gerne at give en stjerne',
   stageUnpacking: 'Udpakker arkiv...',
   stageScanning: 'Scanner datafiler ({current}/{total})...',
   stageRepacking: 'Komprimerer ændrede data ({current}/{total})...',

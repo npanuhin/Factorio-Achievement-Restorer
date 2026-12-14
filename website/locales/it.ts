@@ -28,6 +28,7 @@ export const it = {
   logErr: '[-] Si è verificato un errore durante l’elaborazione: {msg}',
   showLog: 'Mostra log',
   hideLog: 'Nascondi log',
+  starPrompt: 'Se ti è stato utile, considera di lasciare una stella',
   stageUnpacking: 'Estrazione archivio...',
   stageScanning: 'Scansione file di dati ({current}/{total})...',
   stageRepacking: 'Compressione dati modificati ({current}/{total})...',

@@ -28,6 +28,7 @@ export const uk = {
   logErr: '[-] Сталася помилка під час обробки: {msg}',
   showLog: 'Показати лог',
   hideLog: 'Сховати лог',
+  starPrompt: 'Якщо це допомогло — поставте, будь ласка, зірочку',
   stageUnpacking: 'Розпакування архіву...',
   stageScanning: 'Сканування файлів даних ({current}/{total})...',
   stageRepacking: 'Стиснення змінених даних ({current}/{total})...',

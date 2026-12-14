@@ -28,6 +28,7 @@ export const ko = {
   logErr: '[-] 처리 중 오류가 발생했습니다: {msg}',
   showLog: '로그 보기',
   hideLog: '로그 숨기기',
+  starPrompt: '도움이 되었다면 스타를 눌러 주세요',
   stageUnpacking: '압축 푸는 중...',
   stageScanning: '데이터 파일 검사 중 ({current}/{total})...',
   stageRepacking: '수정된 데이터 압축 중 ({current}/{total})...',

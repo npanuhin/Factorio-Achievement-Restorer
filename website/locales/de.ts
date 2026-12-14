@@ -28,6 +28,7 @@ export const de = {
   logErr: '[-] Fehler bei der Verarbeitung: {msg}',
   showLog: 'Protokoll anzeigen',
   hideLog: 'Protokoll ausblenden',
+  starPrompt: 'Wenn dir das geholfen hat, lass gerne einen Stern da',
   stageUnpacking: 'Archiv wird entpackt...',
   stageScanning: 'Dateien werden gescannt ({current}/{total})...',
   stageRepacking: 'Geänderte Daten werden komprimiert ({current}/{total})...',

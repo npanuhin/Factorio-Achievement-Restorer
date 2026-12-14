@@ -28,6 +28,7 @@ export const nl = {
   logErr: '[-] Er is een fout opgetreden tijdens de verwerking: {msg}',
   showLog: 'Logboek tonen',
   hideLog: 'Logboek verbergen',
+  starPrompt: 'Als dit heeft geholpen, overweeg dan een ster te geven',
   stageUnpacking: 'Archief uitpakken...',
   stageScanning: 'Gegevensbestanden scannen ({current}/{total})...',
   stageRepacking: 'Gewijzigde gegevens comprimeren ({current}/{total})...',

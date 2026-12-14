@@ -28,6 +28,7 @@ export const hu = {
   logErr: '[-] Hiba történt a feldolgozás során: {msg}',
   showLog: 'Napló megjelenítése',
   hideLog: 'Napló elrejtése',
+  starPrompt: 'Ha ez segített, kérlek adj egy csillagot',
   stageUnpacking: 'Archívum kicsomagolása...',
   stageScanning: 'Adatfájlok beolvasása ({current}/{total})...',
   stageRepacking: 'Módosított adatok tömörítése ({current}/{total})...',

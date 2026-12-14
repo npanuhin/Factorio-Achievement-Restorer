@@ -28,6 +28,7 @@ export const th = {
   logErr: '[-] เกิดข้อผิดพลาดระหว่างการประมวลผล: {msg}',
   showLog: 'แสดงบันทึก',
   hideLog: 'ซ่อนบันทึก',
+  starPrompt: 'หากเครื่องมือนี้ช่วยคุณได้ โปรดพิจารณากดดาวให้ด้วยนะ',
   stageUnpacking: 'กำลังแตกไฟล์...',
   stageScanning: 'กำลังสแกนไฟล์ข้อมูล ({current}/{total})...',
   stageRepacking: 'กำลังบีบอัดข้อมูลที่แก้ไข ({current}/{total})...',

@@ -28,6 +28,7 @@ export const ru = {
   logErr: '[-] Произошла ошибка во время обработки: {msg}',
   showLog: 'Показать лог',
   hideLog: 'Скрыть лог',
+  starPrompt: 'Если помогло — поставьте звёздочку на GitHub',
   stageUnpacking: 'Распаковка архива...',
   stageScanning: 'Сканирование файлов данных ({current}/{total})...',
   stageRepacking: 'Сжатие изменённых данных ({current}/{total})...',

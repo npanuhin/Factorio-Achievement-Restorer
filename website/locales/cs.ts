@@ -28,6 +28,7 @@ export const cs = {
   logErr: '[-] Při zpracování došlo k chybě: {msg}',
   showLog: 'Zobrazit log',
   hideLog: 'Skrýt log',
+  starPrompt: 'Pokud vám to pomohlo, dejte prosím hvězdičku',
   stageUnpacking: 'Rozbalování archivu...',
   stageScanning: 'Skenování datových souborů ({current}/{total})...',
   stageRepacking: 'Komprese upravených dat ({current}/{total})...',

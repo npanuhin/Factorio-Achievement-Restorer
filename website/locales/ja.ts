@@ -28,6 +28,7 @@ export const ja = {
   logErr: '[-] 処理中にエラーが発生しました: {msg}',
   showLog: 'ログを表示',
   hideLog: 'ログを非表示',
+  starPrompt: 'お役に立てたなら、ぜひスターをお願いします',
   stageUnpacking: 'アーカイブを展開中...',
   stageScanning: 'データファイルをスキャン中 ({current}/{total})...',
   stageRepacking: '変更されたデータを圧縮中 ({current}/{total})...',

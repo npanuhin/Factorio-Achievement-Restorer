@@ -28,6 +28,7 @@ export const fr = {
   logErr: '[-] Une erreur est survenue pendant le traitement : {msg}',
   showLog: 'Afficher le journal',
   hideLog: 'Masquer le journal',
+  starPrompt: 'Si cela vous a aidé, pensez à laisser une étoile',
   stageUnpacking: 'Décompression de l’archive...',
   stageScanning: 'Analyse des fichiers de données ({current}/{total})...',
   stageRepacking: 'Compression des données modifiées ({current}/{total})...',

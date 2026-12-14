@@ -28,6 +28,7 @@ export const pl = {
   logErr: '[-] Wystąpił błąd podczas przetwarzania: {msg}',
   showLog: 'Pokaż log',
   hideLog: 'Ukryj log',
+  starPrompt: 'Jeśli to pomogło, rozważ proszę zostawienie gwiazdki',
   stageUnpacking: 'Rozpakowywanie archiwum...',
   stageScanning: 'Skanowanie plików danych ({current}/{total})...',
   stageRepacking: 'Kompresowanie zmodyfikowanych danych ({current}/{total})...',

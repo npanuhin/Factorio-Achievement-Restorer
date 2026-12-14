@@ -28,6 +28,7 @@ export const ro = {
   logErr: '[-] A apărut o eroare în timpul procesării: {msg}',
   showLog: 'Afișează jurnalul',
   hideLog: 'Ascunde jurnalul',
+  starPrompt: 'Dacă ți-a fost de ajutor, oferă-i te rog o stea',
   stageUnpacking: 'Se dezarhivează arhiva...',
   stageScanning: 'Se scanează fișierele de date ({current}/{total})...',
   stageRepacking: 'Se comprimă datele modificate ({current}/{total})...',

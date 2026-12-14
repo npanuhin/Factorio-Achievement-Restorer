@@ -28,6 +28,7 @@ export const sv = {
   logErr: '[-] Ett fel uppstod under bearbetningen: {msg}',
   showLog: 'Visa logg',
   hideLog: 'Dölj logg',
+  starPrompt: 'Om detta hjälpte dig, överväg gärna att ge en stjärna',
   stageUnpacking: 'Packar upp arkiv...',
   stageScanning: 'Skannar datafiler ({current}/{total})...',
   stageRepacking: 'Komprimerar ändrade data ({current}/{total})...',

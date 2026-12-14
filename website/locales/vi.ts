@@ -28,6 +28,7 @@ export const vi = {
   logErr: '[-] Đã xảy ra lỗi trong quá trình xử lý: {msg}',
   showLog: 'Hiện nhật ký',
   hideLog: 'Ẩn nhật ký',
+  starPrompt: 'Nếu công cụ này hữu ích, hãy cân nhắc tặng một ngôi sao nhé',
   stageUnpacking: 'Đang giải nén...',
   stageScanning: 'Đang quét các file dữ liệu ({current}/{total})...',
   stageRepacking: 'Đang nén dữ liệu đã sửa đổi ({current}/{total})...',

@@ -28,6 +28,7 @@ export const pt = {
   logErr: '[-] Ocorreu um erro durante o processamento: {msg}',
   showLog: 'Mostrar log',
   hideLog: 'Ocultar log',
+  starPrompt: 'Se isso ajudou, considere dar uma estrela',
   stageUnpacking: 'Descompactando arquivo...',
   stageScanning: 'Verificando arquivos de dados ({current}/{total})...',
   stageRepacking: 'Compactando dados modificados ({current}/{total})...',

@@ -22,6 +22,18 @@ const pathHintToggle = document.getElementById('pathHintToggle') as HTMLButtonEl
 const pathHintExpanded = document.getElementById('pathHintExpanded') as HTMLElement;
 const pathHintLabel = document.getElementById('pathHintLabel') as HTMLElement;
 const pathHintItems = Array.from(document.querySelectorAll('.path-hint-item')) as HTMLElement[];
+const starCta = document.getElementById('starCta') as HTMLAnchorElement | null;
+
+function setStarCtaVisible(visible: boolean): void {
+  if (!starCta) return;
+  starCta.classList.toggle('visible', visible);
+  starCta.setAttribute('aria-hidden', visible ? 'false' : 'true');
+  if (visible) {
+    starCta.removeAttribute('tabindex');
+  } else {
+    starCta.setAttribute('tabindex', '-1');
+  }
+}
 
 // Detect OS
 type OS = 'win' | 'mac' | 'linux';
@@ -263,6 +275,7 @@ async function processFile(file: File): Promise<void> {
 
   statusCard.style.display = 'block';
   downloadBtn.style.display = 'none';
+  setStarCtaVisible(false);
   statusTitle.innerText = t('statusProcessing', { name: file.name });
   clearLog();
 
@@ -298,6 +311,7 @@ async function processFile(file: File): Promise<void> {
         patchedFileName = `${baseName}_achievements_restored.zip`;
 
         downloadBtn.style.display = 'inline-flex';
+        setStarCtaVisible(true);
         break;
       }
       case 'clean': {

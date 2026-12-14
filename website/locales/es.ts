@@ -28,6 +28,7 @@ export const es = {
   logErr: '[-] Ocurrió un error durante el procesamiento: {msg}',
   showLog: 'Mostrar registro',
   hideLog: 'Ocultar registro',
+  starPrompt: 'Si esto te resultó útil, considera darle una estrella',
   stageUnpacking: 'Descomprimiendo archivo...',
   stageScanning: 'Escaneando archivos de datos ({current}/{total})...',
   stageRepacking: 'Comprimiendo datos modificados ({current}/{total})...',

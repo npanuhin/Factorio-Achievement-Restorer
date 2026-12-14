@@ -28,6 +28,7 @@ export const tr = {
   logErr: '[-] İşlem sırasında bir hata oluştu: {msg}',
   showLog: 'Günlüğü göster',
   hideLog: 'Günlüğü gizle',
+  starPrompt: 'Bu işinize yaradıysa lütfen bir yıldız vermeyi düşünün',
   stageUnpacking: 'Arşiv açılıyor...',
   stageScanning: 'Veri dosyaları taranıyor ({current}/{total})...',
   stageRepacking: 'Değiştirilen veriler sıkıştırılıyor ({current}/{total})...',

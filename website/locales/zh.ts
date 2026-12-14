@@ -28,6 +28,7 @@ export const zh = {
   logErr: '[-] 处理过程中发生错误：{msg}',
   showLog: '显示日志',
   hideLog: '隐藏日志',
+  starPrompt: '如果这对你有帮助，请考虑点个 Star 支持一下',
   stageUnpacking: '正在解压存档...',
   stageScanning: '正在扫描数据文件 ({current}/{total})...',
   stageRepacking: '正在压缩已修改的数据 ({current}/{total})...',

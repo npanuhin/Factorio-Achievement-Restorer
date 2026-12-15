@@ -1,5 +1,5 @@
 export const ja = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Factorio のセーブデータで Steam 実績を再有効化',
   subtitle2: 'MOD を有効にしてプレイすると実績は再度無効化されます',
   modsTooltip: 'Steam 実績は、コンソールコマンドの再実行やマップエディタを開くまで有効のままです。MOD が導入されている場合、Factorio はゲーム実行ファイル内で直接実績を無効化するため、セーブデータを書き換えても回避できません。これを解除するにはゲーム本体のバイナリを変更する必要があり、本ツールの対象外となります。',

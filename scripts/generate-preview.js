@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 
-const title = "Factorio Achievement Restorer";
+const title = "Factorio Save Achievement Enabler";
 const subtitle = "Re-enable Steam achievements in Factorio saves";
 const warning = "Running the game with mods will still disable the achievements";
 const pathLabel = "Default saves directory (Windows):";
@@ -45,7 +45,7 @@ export async function generatePreviewSvg() {
   const height = 515;
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="100%">
-  <a href="https://npanuhin.github.io/Factorio-Achievement-Restorer" target="_blank" rel="noopener noreferrer">
+  <a href="https://npanuhin.github.io/factorio-achievement-enabler" target="_blank" rel="noopener noreferrer">
   <defs>
     <style>
       @font-face {

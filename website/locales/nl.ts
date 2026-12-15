@@ -1,5 +1,5 @@
 export const nl = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Steam-prestaties opnieuw inschakelen in Factorio-saves',
   subtitle2: 'Het spel starten met mods schakelt prestaties nog steeds uit',
   modsTooltip: 'Steam-prestaties blijven ingeschakeld totdat er een ander consolecommando wordt uitgevoerd of de kaarteditor wordt geopend. Als er mods zijn geïnstalleerd, schakelt Factorio Steam-prestaties rechtstreeks in het uitvoerbare bestand uit — dit kan niet worden omzeild door het opslagbestand te bewerken en vereist het patchen van spelbestanden (buiten het bereik van deze tool).',

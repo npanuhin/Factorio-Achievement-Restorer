@@ -1,5 +1,5 @@
 export const ko = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Factorio 세이브 파일에서 Steam 도전과제 다시 활성화',
   subtitle2: '모드를 적용한 채로 게임을 실행하면 도전과제가 다시 비활성화됩니다',
   modsTooltip: 'Steam 도전과제는 다른 콘솔 명령을 실행하거나 맵 에디터를 열기 전까지 유지됩니다. 모드가 설치된 경우 Factorio는 실행 파일 내부에서 직접 도전과제를 비활성화하므로 세이브 수정으로는 우회할 수 없으며 게임 바이너리 패치가 필요합니다(이 도구의 지원 범위를 벗어남).',

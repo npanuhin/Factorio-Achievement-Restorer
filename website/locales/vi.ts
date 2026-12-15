@@ -1,5 +1,5 @@
 export const vi = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Bật lại thành tích Steam trong file lưu Factorio',
   subtitle2: 'Khởi chạy trò chơi với bản mod vẫn sẽ vô hiệu hóa thành tích',
   modsTooltip: 'Thành tích Steam sẽ tiếp tục được bật cho đến khi lệnh console khác được thực thi hoặc trình chỉnh sửa bản đồ được mở. Nếu cài đặt bản mod, Factorio sẽ tắt thành tích Steam trực tiếp trong file thực thi khi trò chơi đang chạy — không thể vượt qua điều này bằng cách chỉnh sửa file lưu và yêu cầu vá file nhị phân của trò chơi (nằm ngoài phạm vi của công cụ này).',

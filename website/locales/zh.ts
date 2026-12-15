@@ -1,5 +1,5 @@
 export const zh = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: '重新启用异星工厂存档中的 Steam 成就',
   subtitle2: '启用模组运行游戏仍会禁用成就',
   modsTooltip: 'Steam 成就会一直保持启用状态，直到执行另一个控制台指令或打开地图编辑器。如果安装了模组，Factorio 会在游戏运行时直接在可执行程序中禁用 Steam 成就——这无法通过修改存档文件绕过，需要修补游戏二进制文件（这超出了本工具的范围）。',

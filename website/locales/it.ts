@@ -1,5 +1,5 @@
 export const it = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Riattiva gli obiettivi Steam nei salvataggi di Factorio',
   subtitle2: 'Avviare il gioco con mod disattiverà comunque gli obiettivi',
   modsTooltip: 'Gli obiettivi Steam rimangono attivi finché non viene eseguito un altro comando da console o aperto l’editor della mappa. Se sono installate mod, Factorio disattiva gli obiettivi Steam durante l’esecuzione direttamente nell’eseguibile del gioco: questo non può essere aggirato modificando il salvataggio e richiede la modifica dei binari del gioco (al di fuori dello scopo di questo strumento).',

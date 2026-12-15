@@ -1,5 +1,5 @@
 export const hu = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Steam teljesítmények újraengedélyezése Factorio mentésekben',
   subtitle2: 'A játék modokkal való futtatása továbbra is letiltja a teljesítményeket',
   modsTooltip: 'A Steam teljesítmények engedélyezve maradnak mindaddig, amíg újabb konzolparancsot nem futtat, vagy meg nem nyitja a térképszerkesztőt. Ha modok vannak telepítve, a Factorio futás közben közvetlenül a játék futtatható fájljában tiltja le a Steam teljesítményeket – ez a mentési fájl módosításával nem kerülhető meg, és a játék binárisainak módosítását igényli (ami nem képezi ezen eszköz részét).',

@@ -41,7 +41,7 @@ jobs:
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7
         with:
-          name: factorio-achievements-reset-preview
+          name: factorio-save-achievement-enabler-preview
           path: './dist'
           if-no-files-found: error
 

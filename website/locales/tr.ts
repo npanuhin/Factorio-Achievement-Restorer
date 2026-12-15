@@ -1,5 +1,5 @@
 export const tr = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Factorio kayıtlarında Steam başarımlarını yeniden etkinleştirin',
   subtitle2: 'Oyunu modlarla çalıştırmak başarımları tekrar devre dışı bırakır',
   modsTooltip: 'Steam başarımları, başka bir konsol komutu çalıştırılana veya harita düzenleyici açılana kadar etkin kalır. Modlar yüklüyse, Factorio başarımları doğrudan oyun çalıştırılabilir dosyasında devre dışı bırakır; bu durum kayıt dosyası düzenlenerek aşılamaz ve oyun ikili dosyalarının yamalanmasını gerektirir (bu aracın kapsamı dışındadır).',

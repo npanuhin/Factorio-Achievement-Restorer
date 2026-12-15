@@ -1,5 +1,5 @@
 export const fr = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Réactiver les succès Steam dans les sauvegardes Factorio',
   subtitle2: 'Lancer le jeu avec des mods désactivera toujours les succès',
   modsTooltip: 'Les succès Steam restent activés jusqu’à ce qu’une autre commande de console soit exécutée ou que l’éditeur de carte soit ouvert. Si des mods sont installés, Factorio désactive les succès Steam en cours d’exécution directement dans l’exécutable du jeu — cela ne peut pas être contourné en modifiant la sauvegarde et nécessite de modifier les binaires du jeu (ce qui dépasse le cadre de cet outil).',

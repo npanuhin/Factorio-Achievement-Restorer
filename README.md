@@ -1,8 +1,8 @@
-<!-- <h1 align="center">Factorio Achievement Restorer</h1> -->
+<!-- <h1 align="center">Factorio Save Achievement Enabler</h1> -->
 
 <p align="center">
-  <a href="https://npanuhin.github.io/Factorio-Achievement-Restorer">
-    <img width="75%" src="./preview.svg" alt="Factorio Achievement Restorer">
+  <a href="https://npanuhin.github.io/factorio-achievement-enabler">
+    <img width="75%" src="./preview.svg" alt="Factorio Save Achievement Enabler">
   </a>
 </p>
 

@@ -1,5 +1,5 @@
 export const de = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Steam-Erfolge in Factorio-Spielständen wieder aktivieren',
   subtitle2: 'Das Starten mit Mods deaktiviert die Erfolge weiterhin',
   modsTooltip: 'Steam-Erfolge bleiben aktiv, bis ein weiterer Konsolenbefehl ausgeführt oder der Karteneditor geöffnet wird. Bei installierten Mods deaktiviert Factorio Steam-Erfolge zur Laufzeit direkt in der Spieldatei – dies kann nicht durch Bearbeiten des Spielstands umgangen werden und erfordert das Patchen von Spieldateien (liegt außerhalb des Rahmens dieses Tools).',

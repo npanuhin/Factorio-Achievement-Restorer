@@ -1,5 +1,5 @@
 export const da = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Genaktiver Steam-præstationer i Factorio-gemte spil',
   subtitle2: 'Start af spillet med mods vil stadig deaktivere præstationer',
   modsTooltip: 'Steam-præstationer forbliver aktiveret, indtil der udføres en anden konsolkommando, eller korteditoren åbnes. Hvis der er installeret mods, deaktiverer Factorio Steam-præstationer direkte i spillets eksekverbare fil under kørsel – dette kan ikke omgås ved at redigere gemmefilen og kræver patching af spilbinærer (uden for dette værktøjs omfang).',

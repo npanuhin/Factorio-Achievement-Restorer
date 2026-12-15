@@ -1,5 +1,5 @@
 export const sv = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Återaktivera Steam-framsteg i Factorio-sparningar',
   subtitle2: 'Att köra spelet med moddar inaktiverar fortfarande framsteg',
   modsTooltip: 'Steam-framsteg förblir aktiverade tills ett annat konsolkommando körs eller kartredigeraren öppnas. Om moddar är installerade inaktiverar Factorio Steam-framsteg direkt i spelets körbara fil vid körning – detta kan inte kringgås genom att redigera sparfilen och kräver modifiering av programmets binärfiler (utanför detta verktygs räckvidd).',

@@ -1,5 +1,5 @@
 export const pt = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Reativar conquistas Steam em saves de Factorio',
   subtitle2: 'Executar o jogo com mods continuará desativando as conquistas',
   modsTooltip: 'As conquistas Steam permanecem ativas até que outro comando de console seja executado ou o editor de mapas seja aberto. Se mods estiverem instalados, o Factorio desativa as conquistas Steam durante a execução diretamente no executável do jogo — isso não pode ser contornado editando o arquivo de save e requer modificação dos binários do jogo (fora do escopo desta ferramenta).',

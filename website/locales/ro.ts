@@ -1,5 +1,5 @@
 export const ro = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Reactivarea realizărilor Steam în salvările Factorio',
   subtitle2: 'Rularea jocului cu moduri va dezactiva în continuare realizările',
   modsTooltip: 'Realizările Steam rămân activate până când se execută o altă comandă de consolă sau se deschide editorul de hărți. Dacă sunt instalate moduri, Factorio dezactivează realizările Steam la rulare direct în executabilul jocului — acest lucru nu poate fi ocolit prin modificarea fișierului de salvare și necesită corecția fișierelor binare ale jocului (în afara scopului acestui instrument).',

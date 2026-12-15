@@ -1,5 +1,5 @@
 export const no = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Gjenopprett Steam-prestasjoner i Factorio-lagringsfiler',
   subtitle2: 'Å starte spillet med modifikasjoner vil fortsatt deaktivere prestasjoner',
   modsTooltip: 'Steam-prestasjoner forblir aktivert frem til en ny konsollkommando utføres eller kartredigereren åpnes. Hvis modifikasjoner er installert, deaktiverer Factorio Steam-prestasjoner direkte i spillets kjørbare fil under kjøring – dette kan ikke omgås ved å redigere lagringsfilen og krever oppdatering av spillbinærer (utenfor dette verktøyets omfang).',

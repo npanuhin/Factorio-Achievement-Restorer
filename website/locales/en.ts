@@ -1,5 +1,5 @@
 export const en = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Re-enable Steam achievements in Factorio saves',
   subtitle2: 'Running the game with mods will still disable the achievements',
   modsTooltip: 'Steam achievements remain enabled until another console command is executed or the map editor is opened. If mods are installed, Factorio disables Steam achievements at runtime directly in the game executable — this cannot be bypassed by modifying the save file and requires patching game binaries (outside the scope of this tool).',

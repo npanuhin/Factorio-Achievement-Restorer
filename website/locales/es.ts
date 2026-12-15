@@ -1,5 +1,5 @@
 export const es = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Reactivar los logros de Steam en partidas de Factorio',
   subtitle2: 'Ejecutar el juego con mods seguirá desactivando los logros',
   modsTooltip: 'Los logros de Steam permanecen activos hasta que se ejecute otro comando de consola o se abra el editor de mapas. Si hay mods instalados, Factorio desactiva los logros de Steam durante la ejecución directamente en el ejecutable del juego; esto no se puede eludir modificando el archivo de guardado y requiere parchear los binarios del juego (fuera del alcance de esta herramienta).',

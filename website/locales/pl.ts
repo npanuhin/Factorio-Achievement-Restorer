@@ -1,5 +1,5 @@
 export const pl = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Przywróć osiągnięcia Steam w zapisach Factorio',
   subtitle2: 'Uruchomienie gry z modami ponownie zablokuje osiągnięcia',
   modsTooltip: 'Osiągnięcia Steam pozostają aktywne do momentu wykonania kolejnego polecenia konsoli lub otwarcia edytora map. Przy aktywnych modach Factorio blokuje osiągnięcia Steam w trakcie działania gry bezpośrednio w pliku wykonywalnym – nie można tego obejść edycją zapisu i wymaga modyfikacji plików binarnych gry (co wykracza poza zakres tego narzędzia).',

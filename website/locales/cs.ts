@@ -1,5 +1,5 @@
 export const cs = {
-  title: 'Factorio Achievement Restorer',
+  title: 'Factorio Save Achievement Enabler',
   subtitle1: 'Znovu povolit Steam achievementy v uložených pozicích Factorio',
   subtitle2: 'Spuštění hry s mody achievementy znovu zakáže',
   modsTooltip: 'Steam achievementy zůstávají povolené, dokud není spuštěn další příkaz konzole nebo otevřen editor mapy. Pokud jsou nainstalovány mody, Factorio achievementy deaktivuje přímo v binárce hry za běhu — to nelze obejít úpravou uložené pozice a vyžaduje patchování herních souborů (mimo rozsah tohoto nástroje).',
